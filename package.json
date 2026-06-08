@@ -1,0 +1,12 @@
+{
+  "name": "recibos-renta",
+  "version": "1.0.0",
+  "description": "Generador de recibos de pago de renta en PDF",
+  "main": "generate.js",
+  "scripts": {
+    "generate": "node generate.js"
+  },
+  "dependencies": {
+    "pdfkit": "^0.16.0"
+  }
+}
